@@ -1,0 +1,10 @@
+C:\Users\79991\OneDrive\Рабочий стол\МДК\animation\animation\bin\Debug\animation.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\animation\animation\bin\Debug\animation.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\animation\animation\bin\Debug\animation.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\animation\animation\obj\Debug\animation.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\animation\animation\obj\Debug\animation.Form1.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\animation\animation\obj\Debug\animation.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\animation\animation\obj\Debug\animation.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\animation\animation\obj\Debug\animation.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\animation\animation\obj\Debug\animation.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\animation\animation\obj\Debug\animation.pdb

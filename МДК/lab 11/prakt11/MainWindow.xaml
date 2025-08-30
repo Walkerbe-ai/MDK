@@ -1,0 +1,22 @@
+﻿<Window x:Class="lab_11.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:prakt11"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Column="0">
+            <TextBlock Text="Введите размер участка n" HorizontalAlignment="Center"/>
+            <TextBox x:Name="txtB" HorizontalAlignment="Center" TextWrapping="Wrap" Width="115" PreviewTextInput="txtB_PreviewTextInput"/>
+            <Button Content="Start" HorizontalAlignment="Left" Height="27" Margin="141, 10, 0 , 0" Width="114" Click="Button_Click"/>
+            <ListBox x:Name="lstB" HorizontalAlignment="Center" Height="207" Margin="18, 15, 18, 0" Width="222"/>
+        </StackPanel>
+        <UniformGrid x:Name="unigr" Grid.Column="1"/>
+    </Grid>
+</Window>

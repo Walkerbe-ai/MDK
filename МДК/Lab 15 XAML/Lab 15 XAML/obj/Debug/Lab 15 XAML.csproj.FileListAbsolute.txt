@@ -1,0 +1,177 @@
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.exe.config
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.exe
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.pdb
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\App.g.cs
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML_MarkupCompile.cache
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML_MarkupCompile.lref
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.g.resources
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab_15_XAML.Properties.Resources.resources
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.GenerateResource.cache
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.exe
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window1.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window1.baml
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab_15_XAML.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window2.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window2.baml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\App.g.cs
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML_MarkupCompile.cache
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML_MarkupCompile.lref
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.exe
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.pdb
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.exe.config
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.exe
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.pdb
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.g.resources
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab_15_XAML.Properties.Resources.resources
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Dictionary1.baml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\App.baml
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.exe
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Dictionary1.baml
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window1.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window2.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window3.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\App.baml
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window1.baml
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window2.baml
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window3.baml
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab_15_XAML.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.exe
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window4.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window4.baml
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window5.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Window5.baml
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\bin\Debug\Newtonsoft.Json.dll
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\bin\Debug\Newtonsoft.Json.xml
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.CopyComplete
+C:\Users\79991\OneDrive\Рабочий стол\Lab 15 XAML\Lab 15 XAML\bin\Debug\runner.json
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page1.g.cs
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page1.baml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.CopyComplete
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page2.g.cs
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page3.g.cs
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page4.g.cs
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page5.g.cs
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page6.g.cs
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page2.baml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page3.baml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page4.baml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page5.baml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page6.baml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.exe.config
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.exe
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Lab 15 XAML.pdb
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Newtonsoft.Json.dll
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Newtonsoft.Json.xml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Dictionary1.baml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\MainWindow.g.cs
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page1.g.cs
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page2.g.cs
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page3.g.cs
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page4.g.cs
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page5.g.cs
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page6.g.cs
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\App.g.cs
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML_MarkupCompile.cache
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML_MarkupCompile.lref
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\App.baml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\MainWindow.baml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page1.baml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page2.baml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page3.baml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page4.baml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page5.baml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page6.baml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.g.resources
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab_15_XAML.Properties.Resources.resources
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.GenerateResource.cache
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.CoreCompileInputs.cache
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.CopyComplete
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.exe
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.pdb
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.AssemblyReference.cache
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page7.g.cs
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page7.baml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page7.g.cs
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page7.baml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page8.g.cs
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page8.baml
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page8.g.cs
+C:\Users\МОиБД\Desktop\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page8.baml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\EPPlus.dll
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\EPPlus.System.Drawing.dll
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\itextsharp.dll
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\EPPlus.xml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\itextsharp.xml
+C:\Users\User\Desktop\Lab 15 XAML\Lab 15 XAML\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\EPPlus.dll
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\EPPlus.System.Drawing.dll
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\itextsharp.dll
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\EPPlus.xml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\itextsharp.xml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Dictionary1.baml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page1.g.cs
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page2.g.cs
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page3.g.cs
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page4.g.cs
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page5.g.cs
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page6.g.cs
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page7.g.cs
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page8.g.cs
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\App.baml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page1.baml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page2.baml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page3.baml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page4.baml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page5.baml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page6.baml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page7.baml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Page8.baml
+C:\Users\User\Desktop\МДК\Lab 15 XAML\Lab 15 XAML\obj\Debug\Lab 15 XAML.csproj.CopyComplete

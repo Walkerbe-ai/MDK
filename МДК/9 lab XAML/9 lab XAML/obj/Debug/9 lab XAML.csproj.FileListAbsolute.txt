@@ -1,0 +1,62 @@
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.exe
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.pdb
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\_9_lab_XAML.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.exe
+C:\Users\79991\OneDrive\Рабочий стол\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.pdb
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.exe.config
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.exe
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.pdb
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\App.g.cs
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML_MarkupCompile.cache
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML_MarkupCompile.lref
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.g.resources
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\_9_lab_XAML.Properties.Resources.resources
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.exe
+C:\Users\User\Desktop\Хуйня\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\_9_lab_XAML.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.CoreCompileInputs.cache
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.exe.config
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.exe
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\bin\Debug\9 lab XAML.pdb
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.AssemblyReference.cache
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\MainWindow.g.cs
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\App.g.cs
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML_MarkupCompile.cache
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML_MarkupCompile.lref
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\MainWindow.baml
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.g.resources
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\_9_lab_XAML.Properties.Resources.resources
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.GenerateResource.cache
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.csproj.CoreCompileInputs.cache
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.exe
+C:\Users\МОиБД\Desktop\9 lab XAML\9 lab XAML\obj\Debug\9 lab XAML.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\Window1.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\9 lab XAML\9 lab XAML\obj\Debug\Window1.baml

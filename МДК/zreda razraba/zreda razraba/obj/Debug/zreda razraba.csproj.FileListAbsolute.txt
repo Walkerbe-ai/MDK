@@ -1,0 +1,30 @@
+C:\Users\User\Desktop\ОАИП\Задачи\zreda razraba\zreda razraba\bin\Debug\zreda razraba.exe.config
+C:\Users\User\Desktop\ОАИП\Задачи\zreda razraba\zreda razraba\bin\Debug\zreda razraba.exe
+C:\Users\User\Desktop\ОАИП\Задачи\zreda razraba\zreda razraba\bin\Debug\zreda razraba.pdb
+C:\Users\User\Desktop\ОАИП\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda razraba.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\ОАИП\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda_razraba.Form1.resources
+C:\Users\User\Desktop\ОАИП\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda_razraba.Properties.Resources.resources
+C:\Users\User\Desktop\ОАИП\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda razraba.csproj.GenerateResource.cache
+C:\Users\User\Desktop\ОАИП\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda razraba.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\ОАИП\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda razraba.exe
+C:\Users\User\Desktop\ОАИП\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda razraba.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\zreda razraba\zreda razraba\bin\Debug\zreda razraba.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\zreda razraba\zreda razraba\bin\Debug\zreda razraba.exe
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\zreda razraba\zreda razraba\bin\Debug\zreda razraba.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda razraba.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda_razraba.Form1.resources
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda_razraba.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda razraba.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda razraba.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda razraba.exe
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\zreda razraba\zreda razraba\obj\Debug\zreda razraba.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\zreda razraba\zreda razraba\bin\Debug\zreda razraba.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\zreda razraba\zreda razraba\bin\Debug\zreda razraba.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\zreda razraba\zreda razraba\bin\Debug\zreda razraba.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\zreda razraba\zreda razraba\obj\Debug\zreda razraba.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\zreda razraba\zreda razraba\obj\Debug\zreda_razraba.Form1.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\zreda razraba\zreda razraba\obj\Debug\zreda_razraba.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\zreda razraba\zreda razraba\obj\Debug\zreda razraba.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\zreda razraba\zreda razraba\obj\Debug\zreda razraba.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\zreda razraba\zreda razraba\obj\Debug\zreda razraba.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\zreda razraba\zreda razraba\obj\Debug\zreda razraba.pdb

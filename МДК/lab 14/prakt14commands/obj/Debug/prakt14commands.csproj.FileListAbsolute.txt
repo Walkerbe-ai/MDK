@@ -1,0 +1,85 @@
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\prakt14commands.csprojAssemblyReference.cache
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\MainWindow.g.cs
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\App.g.cs
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\prakt14commands_MarkupCompile.cache
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\prakt14commands_MarkupCompile.lref
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\bin\Debug\prakt14commands.exe.config
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\bin\Debug\prakt14commands.exe
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\bin\Debug\prakt14commands.pdb
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\MainWindow.baml
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\prakt14commands.g.resources
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\prakt14commands.Properties.Resources.resources
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\prakt14commands.csproj.GenerateResource.cache
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\prakt14commands.csproj.CoreCompileInputs.cache
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\prakt14commands.exe
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\prakt14commands.pdb
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\Window1.g.cs
+C:\Users\79991\source\repos\prakt14commands\prakt14commands\obj\Debug\Window1.baml
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\bin\Debug\prakt14commands.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\bin\Debug\prakt14commands.exe
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\bin\Debug\prakt14commands.pdb
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\prakt14commands.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\Window1.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\prakt14commands_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\prakt14commands_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\Window1.baml
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\prakt14commands.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\prakt14commands.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\prakt14commands.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\prakt14commands.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\prakt14commands.exe
+C:\Users\79991\OneDrive\Рабочий стол\prakt14commands\prakt14commands\obj\Debug\prakt14commands.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\bin\Debug\prakt14commands.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\bin\Debug\prakt14commands.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\bin\Debug\prakt14commands.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\Window1.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\Window1.baml
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.pdb
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\bin\Debug\prakt14commands.exe.config
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\bin\Debug\prakt14commands.exe
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\bin\Debug\prakt14commands.pdb
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\Window1.g.cs
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\App.g.cs
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands_MarkupCompile.cache
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands_MarkupCompile.lref
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\Window1.baml
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.g.resources
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.Properties.Resources.resources
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.csproj.GenerateResource.cache
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.exe
+C:\Users\User\Desktop\МДК\lab 14\prakt14commands\obj\Debug\prakt14commands.pdb
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\bin\Debug\prakt14commands.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\bin\Debug\prakt14commands.exe
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\bin\Debug\prakt14commands.pdb
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\prakt14commands.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\Window1.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\prakt14commands_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\prakt14commands_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\Window1.baml
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\prakt14commands.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\prakt14commands.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\prakt14commands.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\prakt14commands.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\prakt14commands.exe
+C:\Users\79991\OneDrive\Рабочий стол\lab 14\prakt14commands\obj\Debug\prakt14commands.pdb

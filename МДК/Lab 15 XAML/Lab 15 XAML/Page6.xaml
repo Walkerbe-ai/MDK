@@ -1,0 +1,160 @@
+﻿<Page x:Class="Lab_15_XAML.Page6"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lab_15_XAML"
+        mc:Ignorable="d"  x:Name="window5"
+        Title="Marathon Skills 2022 - User management" d:DesignHeight="500" d:DesignWidth="666">
+    <Grid Background="White">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" Grid.Row="0" Background="#FF505050">
+            <Button Height="25" Width="50" Margin="10,0,0,0" FontSize="12" Content="Назад" FontFamily="Open Sans Light" Click="Button_Click">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="5"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+            <TextBlock TextWrapping="Wrap" TextAlignment="Center" Text="MARATHON SKILLS 2022" VerticalAlignment="Top" FontSize="24" FontWeight="Bold" FontFamily="Open Sans Semibold" Foreground="White" HorizontalAlignment="Left" Margin="20,12,0,0"/>
+            <Button FontFamily="Open Sans Light" Width="50" Height="30" Margin="230,0,0,0" Content="Logout" Click="Button_Click_1">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="5"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </StackPanel>
+        <StackPanel Grid.Row="1">
+            <TextBlock FontFamily="Open Sans Light" TextAlignment="Center" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="20" Margin="10,20,18.6,0" Width="629"><Run Text="Управление пользователями"/></TextBlock>
+        </StackPanel>
+        <StackPanel Grid.Row="2" >
+            <Button HorizontalAlignment="Left" Width="117" Height="45" Margin="35,20,0,0" Background="{x:Null}" Click="Button_Click_2">
+                <TextBlock FontSize="15" FontFamily="Open Sans Light" TextAlignment="Center"> + Добавление <LineBreak/> нового</TextBlock>
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="5"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </StackPanel>
+        <StackPanel Margin="0,0,10,0" Grid.Row="3" HorizontalAlignment="Right" Orientation="Horizontal">
+            <Label FontFamily="Open Sans Light" HorizontalAlignment="Right">Сортировка по:</Label>
+            <ComboBox Name="SortBox" FontFamily="Open Sans Light" Width="124" IsEditable="True" IsReadOnly="True" Margin="0,4,0,0" SelectionChanged="SortBox_SelectionChanged" >
+                <TextBlock HorizontalAlignment="Left">Имя</TextBlock>
+                <TextBlock HorizontalAlignment="Left">Фамилия</TextBlock>
+                <TextBlock HorizontalAlignment="Left">Эл.почта</TextBlock>
+                <TextBlock HorizontalAlignment="Left">Пол</TextBlock>
+                <TextBlock HorizontalAlignment="Left">Сбросить</TextBlock>
+            </ComboBox>
+        </StackPanel>
+        <StackPanel Margin="0,0,10,0" Grid.Row="4" HorizontalAlignment="Right" Orientation="Horizontal">
+            <Label FontFamily="Open Sans Light" HorizontalAlignment="Right">Поиск:</Label>
+            <TextBox FontFamily="Open Sans Light" Width="124" Name="Search" Margin="0,6,0,0">
+                <TextBox.Resources>
+                    <VisualBrush x:Key="Email" Opacity="0.6" Stretch="None" AlignmentX="Left" >
+                        <VisualBrush.Transform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform/>
+                                <RotateTransform/>
+                                <TranslateTransform X="3"/>
+                            </TransformGroup>
+                        </VisualBrush.Transform>
+                        <VisualBrush.Visual>
+                            <TextBlock Text="Поиск" FontStyle="Normal" FontSize="14"/>
+                        </VisualBrush.Visual>
+                    </VisualBrush>
+                </TextBox.Resources>
+                <TextBox.Style>
+                    <Style TargetType="TextBox">
+                        <Style.Triggers>
+                            <Trigger Property="Text" Value="{x:Null}">
+                                <Setter Property="Background" Value="{StaticResource Email}"/>
+                            </Trigger>
+                            <Trigger Property="Text" Value="">
+                                <Setter Property="Background" Value="{StaticResource Email}"/>
+                            </Trigger>
+                        </Style.Triggers>
+                    </Style>
+                </TextBox.Style>
+            </TextBox>
+        </StackPanel>
+        <StackPanel Grid.Row="5" HorizontalAlignment="Right">
+            <Button FontFamily="Open Sans Light" Content="Обновить" Margin="0,8,53,0" Width="81" Click="Button_Click_3">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="5"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Grid.Row="6">
+            <Label Name="Count_User" FontFamily="Open Sans Light" Margin="20,0,0,0" >Количество пользователей:</Label>
+            <Button FontFamily="Open Sans Light" HorizontalAlignment="Center" Content="Отчёт" Margin="358,0,0,0" VerticalAlignment="Center" Width="81" Click="Button_Click_5">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="5"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </StackPanel>
+        <DataGrid FontFamily="Open Sans Light" x:Name="dataGrid" Width="600" Height="145" Grid.Row="7"
+                  ColumnWidth="*"
+                  AutoGenerateColumns="False"
+                  HorizontalAlignment="Stretch"
+                  VerticalAlignment="Top" 
+                  Margin="0,0,0,0"
+                  VerticalContentAlignment="Stretch"
+                  HorizontalContentAlignment="Stretch"
+                  CanUserAddRows="False"
+                  CanUserDeleteRows="False"
+                  IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Имя">
+                    <DataGridTextColumn.Binding>
+                        <Binding Path="Name"/>
+                    </DataGridTextColumn.Binding>
+                </DataGridTextColumn>
+                <DataGridTextColumn Header="Фамилия">
+                    <DataGridTextColumn.Binding>
+                        <Binding Path="Surname"/>
+                    </DataGridTextColumn.Binding>
+                </DataGridTextColumn>
+                <DataGridTextColumn Header="Эл.почта">
+                    <DataGridTextColumn.Binding>
+                        <Binding Path="Email"/>
+                    </DataGridTextColumn.Binding>
+                </DataGridTextColumn>
+                <DataGridTextColumn Header="Пол">
+                    <DataGridTextColumn.Binding>
+                        <Binding Path="Gender"/>
+                    </DataGridTextColumn.Binding>
+                </DataGridTextColumn>
+                <DataGridTemplateColumn>
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="Изменить"
+                                    Foreground="Black"
+                                    FontFamily="Open Sans"
+                                    FontWeight="Light"
+                                    Background="LightGray"
+                                    HorizontalAlignment="Center"
+                                    VerticalAlignment="Center"
+                                    Margin="5" Cursor="Hand" Click="Button_Click_4"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Page>

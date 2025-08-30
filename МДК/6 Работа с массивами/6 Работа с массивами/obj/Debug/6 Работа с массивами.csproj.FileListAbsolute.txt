@@ -1,0 +1,41 @@
+C:\Users\nudan\source\repos\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.exe.config
+C:\Users\nudan\source\repos\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.exe
+C:\Users\nudan\source\repos\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.pdb
+C:\Users\nudan\source\repos\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.AssemblyReference.cache
+C:\Users\nudan\source\repos\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.SuggestedBindingRedirects.cache
+C:\Users\nudan\source\repos\6 Работа с массивами\6 Работа с массивами\obj\Debug\_6_Работа_с_массивами.Form1.resources
+C:\Users\nudan\source\repos\6 Работа с массивами\6 Работа с массивами\obj\Debug\_6_Работа_с_массивами.Properties.Resources.resources
+C:\Users\nudan\source\repos\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.GenerateResource.cache
+C:\Users\nudan\source\repos\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.CoreCompileInputs.cache
+C:\Users\nudan\source\repos\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.exe
+C:\Users\nudan\source\repos\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.pdb
+C:\Users\79991\OneDrive\Рабочий стол\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.exe
+C:\Users\79991\OneDrive\Рабочий стол\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.pdb
+C:\Users\79991\OneDrive\Рабочий стол\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\6 Работа с массивами\6 Работа с массивами\obj\Debug\_6_Работа_с_массивами.Form1.resources
+C:\Users\79991\OneDrive\Рабочий стол\6 Работа с массивами\6 Работа с массивами\obj\Debug\_6_Работа_с_массивами.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.exe
+C:\Users\79991\OneDrive\Рабочий стол\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\6 Работа с массивами\6 Работа с массивами\obj\Debug\_6_Работа_с_массивами.Form1.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\6 Работа с массивами\6 Работа с массивами\obj\Debug\_6_Работа_с_массивами.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.pdb
+C:\Users\User\Desktop\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.exe.config
+C:\Users\User\Desktop\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.exe
+C:\Users\User\Desktop\6 Работа с массивами\6 Работа с массивами\bin\Debug\6 Работа с массивами.pdb
+C:\Users\User\Desktop\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\6 Работа с массивами\6 Работа с массивами\obj\Debug\_6_Работа_с_массивами.Form1.resources
+C:\Users\User\Desktop\6 Работа с массивами\6 Работа с массивами\obj\Debug\_6_Работа_с_массивами.Properties.Resources.resources
+C:\Users\User\Desktop\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.GenerateResource.cache
+C:\Users\User\Desktop\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.exe
+C:\Users\User\Desktop\6 Работа с массивами\6 Работа с массивами\obj\Debug\6 Работа с массивами.pdb

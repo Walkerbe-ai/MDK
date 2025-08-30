@@ -1,0 +1,34 @@
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\bin\Debug\prakt12.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\bin\Debug\prakt12.exe
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\bin\Debug\prakt12.pdb
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\lab 12.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\Window1.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\prakt12_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\prakt12_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\Window1.baml
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\prakt12.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\prakt12.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\lab 12.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\lab 12.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\prakt12.exe
+C:\Users\79991\OneDrive\Рабочий стол\prakt12\prakt12\obj\Debug\prakt12.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\bin\Debug\prakt12.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\bin\Debug\prakt12.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\bin\Debug\prakt12.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\lab 12.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\Window1.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\prakt12_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\prakt12_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\Window1.baml
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\prakt12.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\prakt12.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\lab 12.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\lab 12.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\prakt12.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 12\prakt12\obj\Debug\prakt12.pdb

@@ -1,0 +1,30 @@
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\bin\Debug\newprakt 10.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\bin\Debug\newprakt 10.exe
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\bin\Debug\newprakt 10.pdb
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\lab 10.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\newprakt 10_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\newprakt 10_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\newprakt 10.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\newprakt_10.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\lab 10.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\lab 10.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\newprakt 10.exe
+C:\Users\79991\OneDrive\Рабочий стол\lab 10\newprakt 10\obj\Debug\newprakt 10.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\bin\Debug\newprakt 10.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\bin\Debug\newprakt 10.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\bin\Debug\newprakt 10.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\lab 10.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\MainWindow.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\App.g.cs
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\newprakt 10_MarkupCompile.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\newprakt 10_MarkupCompile.lref
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\MainWindow.baml
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\newprakt 10.g.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\newprakt_10.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\lab 10.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\lab 10.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\newprakt 10.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\lab 10\newprakt 10\obj\Debug\newprakt 10.pdb

@@ -1,0 +1,71 @@
+﻿<Window x:Class="_9_lab_XAML.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:_9_lab_XAML"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="1080" Width="1920" WindowStartupLocation="CenterScreen" WindowState="Maximized" MaxWidth="1920" MaxHeight="1080">
+    <Grid>
+        <DockPanel LastChildFill="True">
+            <Menu DockPanel.Dock="Top">
+                <MenuItem Header="_File">
+                    <MenuItem Name="saveMenuItem" Header="_Save" Click="saveMenuItem_Click"/>
+                    <MenuItem Name="openMenuItem" Header="_Open" Click="openMenuItem_Click"/>
+                </MenuItem>
+            </Menu>
+            <ToolBarTray DockPanel.Dock="Top">
+                <ToolBar Name="toolBar">
+                    <Button Name="bBack" Content="Назад" Width="60" Click="bUndo_Click" IsEnabled="True"></Button>
+                    <Button Name="bNext" Content="Вперед" Width="60" Click="bNext_Click" Margin="0,0,0,-0.4" VerticalAlignment="Bottom"></Button>
+                    <Button Name="mainStr" Content="На главную" Click="mainStr_Click"/>
+                    <Button Name="clearP" Content="Очистка" Click="clearP_Click" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    <Separator></Separator>
+                </ToolBar>
+            </ToolBarTray>
+            <Border Padding="10" Background="{DynamicResource {x:Static SystemColors.MenuBarBrushKey}}">
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal" Height="90">
+                        <StackPanel Width="60">
+                            <Button Name="bRed" Height="30" Background="Red" Click="bRed_Click"></Button>
+                            <Button Name="bYellow" Height="30" Background="Yellow" Click="bRed_Click"></Button>
+                            <Button Name="bBlue" Height="30" Background="Blue" Click="bRed_Click"></Button>
+                        </StackPanel>
+                        <StackPanel Width="60">
+                            <Button Name="bGreen" Height="30" Background="Green" Click="bRed_Click"></Button>
+                            <Button Name="bBlack" Height="30" Background="Black" Click="bRed_Click"></Button>
+                            <Button Name="bWhite" Height="30" Background="White" Click="bRed_Click"></Button>
+                        </StackPanel>
+                    </StackPanel>
+                    <Rectangle Name="rColor" Height="30"></Rectangle>
+                    <Label FontWeight="Bold">R:</Label>
+                    <Slider Name="sRed" Minimum="0" Maximum="255" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True" ValueChanged="sRed_ValueChanged_1"></Slider>
+                    <Label FontWeight="Bold">G:</Label>
+                    <Slider Name="sGreen" Minimum="0" Maximum="255" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True" ValueChanged="sRed_ValueChanged_1"></Slider>
+                    <Label FontWeight="Bold">B:</Label>
+                    <Slider Name="sBlue" Minimum="0" Maximum="255" TickPlacement="BottomRight" TickFrequency="1" IsSnapToTickEnabled="True" ValueChanged="sRed_ValueChanged_1"></Slider>
+                    <StackPanel Orientation="Horizontal" Height="30">
+                        <Button Name="bLine" Content="Line" Width="60" Click="bLine_Click" ></Button>
+                        <Button Name="bRect" Content="Rectangle" Width="60" Click="bRect_Click"></Button>
+                        <Button Name="bRush" Content="Brush" Width="60" Click="bRush_Click"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Height="30">
+                        <Button Name="bElipse" Content="Ellipse" Width="60" Click="bElipse_Click"></Button>
+                        <Button Name="bFill" Content="Select" Width="60" Click="bFill_Click"></Button>
+                        <Button Name="bEraser" Content="Eraser" Width="60" Click="bEraser_Click"></Button>
+                    </StackPanel>
+                    <CheckBox Name="cbFillShape" Content="Fill shape"/>
+                    <Separator Height="20"></Separator>
+                    <Label  FontWeight="Bold">Line wight:</Label>
+                    <Slider Name="sBrushThickness" Minimum="1" Maximum="100" IsSnapToTickEnabled="True" ValueChanged="sBrushThickness_ValueChanged_1"></Slider>
+                    <TextBox Name="tBrushThickness"  Text="{Binding ElementName=sBrushThickness,Path=Value}" IsEnabled="True" TextChanged="tBrushThickness_TextChanged" PreviewTextInput="tBrushThickness_PreviewTextInput"></TextBox>
+                </StackPanel>
+            </Border>
+            <DockPanel>
+                <InkCanvas Name="mainCanvas" MouseDown="mainCanvas_MouseDown" MouseEnter="mainCanvas_MouseEnter" MouseLeave="mainCanvas_MouseLeave" MouseLeftButtonUp="mainCanvas_MouseLeftButtonUp" MaxWidth="1920" MaxHeight="1080" MouseMove="mainCanvas_MouseMove" Width="1702" MouseUp="mainCanvas_MouseUp" EditingMode="None" Margin="0,0,0,10.4">
+                    <Image x:Name="myImage" HorizontalAlignment="Center" VerticalAlignment="Center" Stretch="None"/>
+                </InkCanvas>
+            </DockPanel>
+        </DockPanel>
+    </Grid>
+</Window>

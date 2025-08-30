@@ -1,0 +1,30 @@
+C:\Users\User\Desktop\ОАИП\Задачи\pereklychateli\pereklychateli\bin\Debug\pereklychateli.exe.config
+C:\Users\User\Desktop\ОАИП\Задачи\pereklychateli\pereklychateli\bin\Debug\pereklychateli.exe
+C:\Users\User\Desktop\ОАИП\Задачи\pereklychateli\pereklychateli\bin\Debug\pereklychateli.pdb
+C:\Users\User\Desktop\ОАИП\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\ОАИП\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.Form1.resources
+C:\Users\User\Desktop\ОАИП\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.Properties.Resources.resources
+C:\Users\User\Desktop\ОАИП\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.csproj.GenerateResource.cache
+C:\Users\User\Desktop\ОАИП\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\ОАИП\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.exe
+C:\Users\User\Desktop\ОАИП\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\pereklychateli\pereklychateli\bin\Debug\pereklychateli.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\pereklychateli\pereklychateli\bin\Debug\pereklychateli.exe
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\pereklychateli\pereklychateli\bin\Debug\pereklychateli.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.Form1.resources
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.exe
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\pereklychateli\pereklychateli\obj\Debug\pereklychateli.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\pereklychateli\pereklychateli\bin\Debug\pereklychateli.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\pereklychateli\pereklychateli\bin\Debug\pereklychateli.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\pereklychateli\pereklychateli\bin\Debug\pereklychateli.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\pereklychateli\pereklychateli\obj\Debug\pereklychateli.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\pereklychateli\pereklychateli\obj\Debug\pereklychateli.Form1.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\pereklychateli\pereklychateli\obj\Debug\pereklychateli.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\pereklychateli\pereklychateli\obj\Debug\pereklychateli.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\pereklychateli\pereklychateli\obj\Debug\pereklychateli.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\pereklychateli\pereklychateli\obj\Debug\pereklychateli.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\pereklychateli\pereklychateli\obj\Debug\pereklychateli.pdb

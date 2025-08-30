@@ -1,0 +1,20 @@
+C:\Users\79991\OneDrive\Рабочий стол\МДК\File system\File system\bin\Debug\File system.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\File system\File system\bin\Debug\File system.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\File system\File system\bin\Debug\File system.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\File system\File system\obj\Debug\File system.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\File system\File system\obj\Debug\File_system.Form1.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\File system\File system\obj\Debug\File_system.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\File system\File system\obj\Debug\File system.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\File system\File system\obj\Debug\File system.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\File system\File system\obj\Debug\File system.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\File system\File system\obj\Debug\File system.pdb
+C:\Users\User\Desktop\File system\File system\bin\Debug\File system.exe.config
+C:\Users\User\Desktop\File system\File system\bin\Debug\File system.exe
+C:\Users\User\Desktop\File system\File system\bin\Debug\File system.pdb
+C:\Users\User\Desktop\File system\File system\obj\Debug\File system.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\File system\File system\obj\Debug\File_system.Form1.resources
+C:\Users\User\Desktop\File system\File system\obj\Debug\File_system.Properties.Resources.resources
+C:\Users\User\Desktop\File system\File system\obj\Debug\File system.csproj.GenerateResource.cache
+C:\Users\User\Desktop\File system\File system\obj\Debug\File system.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\File system\File system\obj\Debug\File system.exe
+C:\Users\User\Desktop\File system\File system\obj\Debug\File system.pdb

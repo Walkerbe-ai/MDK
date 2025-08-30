@@ -1,0 +1,110 @@
+[
+  {
+    "Email": "fsafkkasf@mail.ru",
+    "Password": "renatNN11@",
+    "Name": "Артём",
+    "Surname": "Десанский",
+    "Photo": "file:///C:/Users/User/Desktop/круг.png",
+    "Gender": "Мужской",
+    "DateOfBirth": "Пт 03.06.22",
+    "TheCountry": "Россия",
+    "Birth_Date_Year": 0,
+    "Color": null
+  },
+  {
+    "Email": "fksadkfk@mail.ru",
+    "Password": "renatNN11@",
+    "Name": "Аким",
+    "Surname": "Мустафаев",
+    "Photo": "file:///C:/Users/User/Desktop/круг.png",
+    "Gender": "Мужской",
+    "DateOfBirth": "Ср 06.07.22",
+    "TheCountry": "Россия",
+    "Birth_Date_Year": 0,
+    "Color": null
+  },
+  {
+    "Email": "kfksdkf@mail.ru",
+    "Password": "renatNN11@",
+    "Name": "Вадим",
+    "Surname": "Зарипов",
+    "Photo": "file:///C:/Users/User/Desktop/круг.png",
+    "Gender": "Мужской",
+    "DateOfBirth": "Сб 11.06.22",
+    "TheCountry": "Россия",
+    "Birth_Date_Year": 0,
+    "Color": null
+  },
+  {
+    "Email": "kdskfk@mail.ru",
+    "Password": "renatNN11@",
+    "Name": "Егорыч",
+    "Surname": "Горохов",
+    "Photo": "file:///C:/Users/User/Desktop/круг.png",
+    "Gender": "Мужской",
+    "DateOfBirth": "Чт 09.06.22",
+    "TheCountry": "Россия",
+    "Birth_Date_Year": 0,
+    "Color": null
+  },
+  {
+    "Email": "поканезнаю@mail.ru",
+    "Password": "renatNN11@",
+    "Name": "Камаль",
+    "Surname": "Сарваров",
+    "Photo": "file:///C:/Users/User/Desktop/круг.png",
+    "Gender": "Мужской",
+    "DateOfBirth": "Пт 17.06.22",
+    "TheCountry": "Россия",
+    "Birth_Date_Year": 0,
+    "Color": null
+  },
+  {
+    "Email": "fksdfk@mail.ru",
+    "Password": "Afjdsjfjsdf@1",
+    "Name": "Роман",
+    "Surname": "Ильин",
+    "Photo": "file:///C:/Users/User/Desktop/код.jpg",
+    "Gender": "Мужской",
+    "DateOfBirth": "30.05.2012",
+    "TheCountry": "Россия",
+    "Birth_Date_Year": 0,
+    "Color": null
+  },
+  {
+    "Email": "fdsfsdjfj@mail.ru",
+    "Password": "Afsajfsd@1",
+    "Name": "Анастасия",
+    "Surname": "Маркина",
+    "Photo": "file:///C:/Users/User/Desktop/круг.png",
+    "Gender": "Мужской",
+    "DateOfBirth": "30.05.2012",
+    "TheCountry": "Россия",
+    "Birth_Date_Year": 2012,
+    "Color": "#FF44EE12"
+  },
+  {
+    "Email": "gjdsjjgjdf@mail.ru",
+    "Password": "Askfkaskf@1",
+    "Name": "Вадим",
+    "Surname": "Зарипов",
+    "Photo": "file:///C:/Users/User/Desktop/HMNLewiJLBpjfllpeISBz6irOy698_Ey3-3sKWgD_hog3Nm-dfQ5Gmj8xp7m_dcdpjBYiPuyWQ9jZ8xwsT_Ly0U7.jpg",
+    "Gender": "Мужской",
+    "DateOfBirth": "22.02.2004",
+    "TheCountry": "Россия",
+    "Birth_Date_Year": 2004,
+    "Color": "#FF44EE12"
+  },
+  {
+    "Email": "ывлалыв@mail.ru",
+    "Password": "Afksdkfk@1",
+    "Name": "Вадим",
+    "Surname": "Пиписька",
+    "Photo": "file:///C:/Users/User/Desktop/HMNLewiJLBpjfllpeISBz6irOy698_Ey3-3sKWgD_hog3Nm-dfQ5Gmj8xp7m_dcdpjBYiPuyWQ9jZ8xwsT_Ly0U7.jpg",
+    "Gender": "Мужской",
+    "DateOfBirth": "22.02.2004",
+    "TheCountry": "Россия",
+    "Birth_Date_Year": 2004,
+    "Color": "#FF44EE12"
+  }
+]

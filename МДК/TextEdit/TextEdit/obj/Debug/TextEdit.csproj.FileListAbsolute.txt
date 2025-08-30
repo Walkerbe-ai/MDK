@@ -1,0 +1,11 @@
+C:\Users\79991\OneDrive\Рабочий стол\МДК\TextEdit\TextEdit\bin\Debug\TextEdit.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\TextEdit\TextEdit\bin\Debug\TextEdit.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\TextEdit\TextEdit\bin\Debug\TextEdit.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\TextEdit\TextEdit\obj\Debug\TextEdit.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\TextEdit\TextEdit\obj\Debug\TextEdit.Form1.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\TextEdit\TextEdit\obj\Debug\TextEdit.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\TextEdit\TextEdit\obj\Debug\TextEdit.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\TextEdit\TextEdit\obj\Debug\TextEdit.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\TextEdit\TextEdit\obj\Debug\TextEdit.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\TextEdit\TextEdit\obj\Debug\TextEdit.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\TextEdit\TextEdit\obj\Debug\TextEdit.About.resources

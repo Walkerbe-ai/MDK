@@ -1,0 +1,30 @@
+C:\Users\User\Desktop\ОАИП\Задачи\Сulculator\Сulculator\bin\Debug\Сulculator.exe.config
+C:\Users\User\Desktop\ОАИП\Задачи\Сulculator\Сulculator\bin\Debug\Сulculator.exe
+C:\Users\User\Desktop\ОАИП\Задачи\Сulculator\Сulculator\bin\Debug\Сulculator.pdb
+C:\Users\User\Desktop\ОАИП\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\ОАИП\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.Form1.resources
+C:\Users\User\Desktop\ОАИП\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.Properties.Resources.resources
+C:\Users\User\Desktop\ОАИП\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.csproj.GenerateResource.cache
+C:\Users\User\Desktop\ОАИП\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\ОАИП\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.exe
+C:\Users\User\Desktop\ОАИП\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\Сulculator\Сulculator\bin\Debug\Сulculator.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\Сulculator\Сulculator\bin\Debug\Сulculator.exe
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\Сulculator\Сulculator\bin\Debug\Сulculator.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.Form1.resources
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.exe
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\Сulculator\Сulculator\obj\Debug\Сulculator.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Сulculator\Сulculator\bin\Debug\Сulculator.exe.config
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Сulculator\Сulculator\bin\Debug\Сulculator.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Сulculator\Сulculator\bin\Debug\Сulculator.pdb
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Сulculator\Сulculator\obj\Debug\Сulculator.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Сulculator\Сulculator\obj\Debug\Сulculator.Form1.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Сulculator\Сulculator\obj\Debug\Сulculator.Properties.Resources.resources
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Сulculator\Сulculator\obj\Debug\Сulculator.csproj.GenerateResource.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Сulculator\Сulculator\obj\Debug\Сulculator.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Сulculator\Сulculator\obj\Debug\Сulculator.exe
+C:\Users\79991\OneDrive\Рабочий стол\МДК\Сulculator\Сulculator\obj\Debug\Сulculator.pdb
